@@ -1,0 +1,13 @@
+{
+  "name": "toollint-schema",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Lint tool-calling JSON schemas for missing required fields.",
+  "author": "Hannah Brooks",
+  "license": "MIT",
+  "scripts": {
+    "lint": "node --experimental-strip-types --check src/schema.ts && node --experimental-strip-types --check src/toollint.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  }
+}

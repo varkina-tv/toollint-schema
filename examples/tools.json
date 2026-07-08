@@ -1,0 +1,21 @@
+{
+  "type": "function",
+  "function": {
+    "name": "ssh_config_read",
+    "description": "Read a Host block from an SSH config file.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string",
+          "description": "Path to the SSH config file."
+        },
+        "host": {
+          "type": "string",
+          "description": "Host alias to inspect."
+        }
+      },
+      "required": ["path", "host"]
+    }
+  }
+}
